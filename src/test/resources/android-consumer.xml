@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Android Consumer Suite">
+
+    <parameter name="platform" value="android"/>
+    <parameter name="appType" value="consumer"/>
+    <parameter name="deviceName" value="AndroidDevice"/>
+
+    <test name="Login Test">
+        <classes>
+            <class name="com.gr.automation.tests.SampleTest"/>
+        </classes>
+    </test>
+
+</suite>
